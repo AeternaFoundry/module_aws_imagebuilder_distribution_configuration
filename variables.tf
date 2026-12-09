@@ -160,7 +160,7 @@ EOT
         alltrue([for item in v.distribution : (item.container_distribution_configuration == null || (contains(["ECR"], item.container_distribution_configuration.target_repository.service)))])
       )
     ])
-    error_message = "must be one of: ECR"
+    error_message = "must be one of: \"ECR\""
   }
   validation {
     condition = alltrue([
